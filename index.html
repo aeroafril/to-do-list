@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="left-section">
+        <h1>Modern <span class="highlight">to-do list</span></h1>
+        <form class="form">
+            <p class="form-title">Masukkan yang ingin kamu kerjakan:</p>
+            <input 
+                type="text" 
+                class="input" 
+                placeholder="Enter your task"
+                autocomplete="off">
+        </form>
+    </div>
+
+    <div class="container">
+        <div class="days-container">
+            <div class="day-item">
+                <span class="day-name">MIN</span>
+                <span class="day-number"></span>
+            </div>
+            <div class="day-item">
+                <span class="day-name">SEN</span>
+                <span class="day-number"></span>
+            </div>
+            <div class="day-item">
+                <span class="day-name">SEL</span>
+                <span class="day-number"></span>
+            </div>
+            <div class="day-item">
+                <span class="day-name">RAB</span>
+                <span class="day-number"></span>
+            </div>
+            <div class="day-item">
+                <span class="day-name">KAM</span>
+                <span class="day-number"></span>
+            </div>
+            <div class="day-item">
+                <span class="day-name">JUM</span>
+                <span class="day-number"></span>
+            </div>
+            <div class="day-item">
+                <span class="day-name">SAB</span>
+                <span class="day-number"></span>
+            </div>
+        </div>
+        <ul class="list"></ul>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
